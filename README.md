@@ -3,6 +3,7 @@
 > Open-source local-first pipeline powering **My Other Office** (`@MyOtherOffice`): turn raw 4K horizontal & vertical travel footage into stabilized, localized English YouTube / Shorts / Reels / TikTok / X posts with self-hosted [Postiz](https://github.com/gitroomhq/postiz-app).
 
 🎬 **Watch the films on YouTube**: https://www.youtube.com/@MyOtherOffice  
+🐦 **Follow the build-in-public journey on X**: https://x.com/MyOtherOfficeTV  
 📩 **Business & collaborations**: `maochongmao06@gmail.com`
 
 ---
